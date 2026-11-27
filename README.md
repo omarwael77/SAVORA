@@ -24,7 +24,25 @@ SAVORA is a Flutter recipe application that helps users discover delicious meals
 
 ## 📸 Screenshots
 
-Screenshots will be added soon.
+<p align="center">
+  <img src="media/screenshots/Screenshot%202026-11-27%20171726.png" width="220" />
+  <img src="media/screenshots/Screenshot%202026-11-27%20171848.png" width="220" />
+</p>
+
+<p align="center">
+  <img src="media/screenshots/Screenshot%202026-11-27%20171922.png" width="220" />
+  <img src="media/screenshots/Screenshot%202026-11-27%20171948.png" width="220" />
+</p>
+
+<p align="center">
+  <img src="media/screenshots/Screenshot%202026-11-27%20172019.png" width="220" />
+  <img src="media/screenshots/Screenshot%202026-11-27%20172050.png" width="220" />
+</p>
+
+<p align="center">
+  <img src="media/screenshots/Screenshot%202026-11-27%20172131.png" width="220" />
+  <img src="media/screenshots/Screenshot%202026-11-27%20172207.png" width="220" />
+</p>
 
 ## 🚀 Getting Started
 
