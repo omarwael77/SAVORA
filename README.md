@@ -1,17 +1,57 @@
-# recipes_app
+# 🍽️ SAVORA
 
-A new Flutter project.
+### Discover. Explore. Cook.
 
-## Getting Started
+SAVORA is a Flutter recipe application that helps users discover delicious meals, explore recipes, view cooking instructions, and save their favorite recipes.
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Browse and discover recipes.
+- Search for recipes.
+- Explore food categories.
+- View recipe details.
+- Display ingredients and cooking instructions.
+- Save and remove favorite recipes.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠️ Technologies
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- flutter_bloc (Cubit)
+- Dio
+- REST API
+- DummyJSON
+
+## 📸 Screenshots
+
+Screenshots will be added soon.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/omarwael77/SAVORA.git
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## 🌐 API
+
+Recipe data provided by [DummyJSON](https://dummyjson.com/).
+
+## 👨‍💻 Author
+
+**Omar Wael**
+
+[GitHub Profile](https://github.com/omarwael77)
